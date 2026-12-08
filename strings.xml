@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LayarLens</string>
+    <string name="service_desc">LayarLens mengambil satu tangkapan layar saat kamu menahan area pemicu selama 2 detik, lalu mengirimnya ke Claude API untuk dijelaskan. Layanan ini tidak membaca isi layar di latar belakang.</string>
+</resources>
